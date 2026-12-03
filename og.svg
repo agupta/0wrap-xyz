@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0a0b0c"/>
+
+  <g transform="translate(820, 290)" opacity="0.9">
+    <circle cx="200" cy="200" r="170" fill="none" stroke="#1c1e22" stroke-width="1.4"/>
+    <circle cx="200" cy="200" r="170" fill="none" stroke="#1c1e22" stroke-width="1.4" stroke-dasharray="2 8" opacity="0.6" transform="rotate(-12 200 200)"/>
+    <path d="M 200 30 A 170 170 0 0 1 370 200" fill="none" stroke="#3ee089" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="370" cy="200" r="5" fill="#3ee089"/>
+  </g>
+
+  <g transform="translate(72, 72)">
+    <circle cx="14" cy="20" r="14" fill="none" stroke="#f0f0ee" stroke-width="2.5"/>
+    <path d="M 14 6 A 14 14 0 0 1 28 20" fill="none" stroke="#3ee089" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="28" cy="20" r="2.4" fill="#3ee089"/>
+    <text x="44" y="28" fill="#f0f0ee" font-family="Menlo, 'Courier New', monospace" font-size="22" font-weight="500">0wrap<tspan fill="#7c7e80">.xyz</tspan></text>
+  </g>
+
+  <text x="1128" y="98" text-anchor="end" fill="#7c7e80" font-family="Menlo, 'Courier New', monospace" font-size="13" font-weight="400" letter-spacing="3">RWA · ON-CHAIN INFRA</text>
+
+  <g transform="translate(72, 218)">
+    <circle cx="6" cy="-5" r="6" fill="#7c7e80"/>
+    <text x="24" y="0" fill="#7c7e80" font-family="Menlo, 'Courier New', monospace" font-size="14" font-weight="500" letter-spacing="2.5">NOT ACCEPTING PARTNERS</text>
+  </g>
+
+  <g font-family="Menlo, 'Courier New', monospace" font-weight="700">
+    <text x="72" y="318" fill="#f0f0ee" font-size="68" letter-spacing="-3">we wrap</text>
+    <text x="72" y="402" font-size="60" letter-spacing="-2" fill="#f0f0ee">[ treasury bills ]</text>
+    <text x="730" y="402" font-size="60" letter-spacing="-2" fill="#3ee089">→  0TBILL</text>
+    <text x="72" y="486" fill="#f0f0ee" font-size="68" letter-spacing="-3">as on-chain instruments.</text>
+  </g>
+
+  <text x="72" y="558" fill="#7c7e80" font-family="Menlo, 'Courier New', monospace" font-size="17" font-weight="400">Tokenization-as-a-service for funds and asset managers.</text>
+</svg>
